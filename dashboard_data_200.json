@@ -1,0 +1,5304 @@
+{
+  "metadata": {
+    "updated_at": "February 08, 2026 03:02 EST",
+    "total_tracked": 251,
+    "avg_risk_score": 50.8
+  },
+  "risk_distribution": {
+    "CRITICAL": 0,
+    "HIGH": 53,
+    "ELEVATED": 155,
+    "MODERATE": 43,
+    "LOW": 0
+  },
+  "top_rankings": [
+    {
+      "rank": 1,
+      "name": "Expensify",
+      "ticker": "EXFY",
+      "category": "Expense Management",
+      "market_cap_b": 0.6,
+      "arr_m": 140.0,
+      "total_risk_score": 76.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 85,
+        "revenue_concentration": 85,
+        "proprietary_data": 70,
+        "switching_costs": 55,
+        "regulatory_moat": 80
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Credit Karma Tax",
+      "ticker": "Private",
+      "category": "Tax Software",
+      "market_cap_b": 8.5,
+      "arr_m": 0.0,
+      "total_risk_score": 71.8,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 78,
+        "revenue_concentration": 86,
+        "proprietary_data": 66,
+        "switching_costs": 58,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "FreeTaxUSA",
+      "ticker": "Private",
+      "category": "Tax Software",
+      "market_cap_b": 0.18,
+      "arr_m": 32.0,
+      "total_risk_score": 69.8,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 76,
+        "revenue_concentration": 84,
+        "proprietary_data": 64,
+        "switching_costs": 56,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Betterment",
+      "ticker": "Private",
+      "category": "Wealth Tech",
+      "market_cap_b": 1.3,
+      "arr_m": 75.0,
+      "total_risk_score": 69.4,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 77,
+        "revenue_concentration": 82,
+        "proprietary_data": 58,
+        "switching_costs": 68,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Riskalyze Autopilot",
+      "ticker": "Private",
+      "category": "Robo-Advisor",
+      "market_cap_b": 0.95,
+      "arr_m": 42.0,
+      "total_risk_score": 69.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 78,
+        "revenue_concentration": 82,
+        "proprietary_data": 60,
+        "switching_costs": 52,
+        "regulatory_moat": 66
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Wealthfront for Advisors",
+      "ticker": "Private",
+      "category": "Robo-Advisor",
+      "market_cap_b": 1.4,
+      "arr_m": 78.0,
+      "total_risk_score": 69.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 78,
+        "revenue_concentration": 82,
+        "proprietary_data": 60,
+        "switching_costs": 52,
+        "regulatory_moat": 66
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "PlanPlus",
+      "ticker": "Private",
+      "category": "Financial Planning",
+      "market_cap_b": 0.18,
+      "arr_m": 15.0,
+      "total_risk_score": 67.3,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 78,
+        "revenue_concentration": 84,
+        "proprietary_data": 56,
+        "switching_costs": 46,
+        "regulatory_moat": 62
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Owler",
+      "ticker": "Private",
+      "category": "Competitive Intelligence",
+      "market_cap_b": 0.28,
+      "arr_m": 18.0,
+      "total_risk_score": 67.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 76,
+        "revenue_concentration": 80,
+        "proprietary_data": 58,
+        "switching_costs": 50,
+        "regulatory_moat": 64
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Income Lab",
+      "ticker": "Private",
+      "category": "Retirement",
+      "market_cap_b": 0.28,
+      "arr_m": 22.0,
+      "total_risk_score": 67.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 76,
+        "revenue_concentration": 80,
+        "proprietary_data": 58,
+        "switching_costs": 50,
+        "regulatory_moat": 64
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Elements",
+      "ticker": "Private",
+      "category": "Financial Planning",
+      "market_cap_b": 0.38,
+      "arr_m": 28.0,
+      "total_risk_score": 67.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 76,
+        "revenue_concentration": 80,
+        "proprietary_data": 58,
+        "switching_costs": 50,
+        "regulatory_moat": 64
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "Betterment for Advisors",
+      "ticker": "Private",
+      "category": "Robo-Advisor",
+      "market_cap_b": 1.3,
+      "arr_m": 85.0,
+      "total_risk_score": 67.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 76,
+        "revenue_concentration": 80,
+        "proprietary_data": 58,
+        "switching_costs": 50,
+        "regulatory_moat": 64
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Emburse",
+      "ticker": "Private",
+      "category": "Expense Management",
+      "market_cap_b": 1.2,
+      "arr_m": 95.0,
+      "total_risk_score": 67.0,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 76,
+        "revenue_concentration": 72,
+        "proprietary_data": 58,
+        "switching_costs": 52,
+        "regulatory_moat": 75
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "Wealthfront",
+      "ticker": "Private",
+      "category": "Wealth Tech",
+      "market_cap_b": 1.4,
+      "arr_m": 85.0,
+      "total_risk_score": 67.0,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 75,
+        "revenue_concentration": 80,
+        "proprietary_data": 55,
+        "switching_costs": 65,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "Stash",
+      "ticker": "Private",
+      "category": "Wealth Tech",
+      "market_cap_b": 1.4,
+      "arr_m": 82.0,
+      "total_risk_score": 66.8,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 74,
+        "revenue_concentration": 80,
+        "proprietary_data": 56,
+        "switching_costs": 64,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "Holistiplan",
+      "ticker": "Private",
+      "category": "Tax Planning",
+      "market_cap_b": 0.45,
+      "arr_m": 35.0,
+      "total_risk_score": 66.3,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 78,
+        "revenue_concentration": 82,
+        "proprietary_data": 55,
+        "switching_costs": 45,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "TaxAct",
+      "ticker": "Private",
+      "category": "Tax Software",
+      "market_cap_b": 0.42,
+      "arr_m": 68.0,
+      "total_risk_score": 65.8,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 72,
+        "revenue_concentration": 80,
+        "proprietary_data": 60,
+        "switching_costs": 52,
+        "regulatory_moat": 54
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "WealthTrace",
+      "ticker": "Private",
+      "category": "Financial Planning",
+      "market_cap_b": 0.28,
+      "arr_m": 22.0,
+      "total_risk_score": 65.3,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 76,
+        "revenue_concentration": 82,
+        "proprietary_data": 54,
+        "switching_costs": 44,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "Blueleaf",
+      "ticker": "Private",
+      "category": "Reporting",
+      "market_cap_b": 0.28,
+      "arr_m": 22.0,
+      "total_risk_score": 65.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 74,
+        "revenue_concentration": 78,
+        "proprietary_data": 56,
+        "switching_costs": 48,
+        "regulatory_moat": 62
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "LaserApp",
+      "ticker": "Private",
+      "category": "Application Processing",
+      "market_cap_b": 0.35,
+      "arr_m": 28.0,
+      "total_risk_score": 65.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 74,
+        "revenue_concentration": 78,
+        "proprietary_data": 56,
+        "switching_costs": 48,
+        "regulatory_moat": 62
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "Timeline",
+      "ticker": "Private",
+      "category": "Financial Planning",
+      "market_cap_b": 0.42,
+      "arr_m": 32.0,
+      "total_risk_score": 65.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 74,
+        "revenue_concentration": 78,
+        "proprietary_data": 56,
+        "switching_costs": 48,
+        "regulatory_moat": 62
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "Vestorly",
+      "ticker": "Private",
+      "category": "Marketing",
+      "market_cap_b": 0.35,
+      "arr_m": 28.0,
+      "total_risk_score": 65.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 74,
+        "revenue_concentration": 78,
+        "proprietary_data": 56,
+        "switching_costs": 48,
+        "regulatory_moat": 62
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "Acorns",
+      "ticker": "Private",
+      "category": "Wealth Tech",
+      "market_cap_b": 2.2,
+      "arr_m": 145.0,
+      "total_risk_score": 64.8,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 72,
+        "revenue_concentration": 78,
+        "proprietary_data": 54,
+        "switching_costs": 62,
+        "regulatory_moat": 48
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 23,
+      "name": "Spendesk",
+      "ticker": "Private",
+      "category": "Expense Management",
+      "market_cap_b": 1.1,
+      "arr_m": 65.0,
+      "total_risk_score": 64.7,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 74,
+        "revenue_concentration": 70,
+        "proprietary_data": 55,
+        "switching_costs": 50,
+        "regulatory_moat": 72
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 24,
+      "name": "Wave",
+      "ticker": "Private",
+      "category": "Accounting",
+      "market_cap_b": 0.45,
+      "arr_m": 42.0,
+      "total_risk_score": 64.3,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 74,
+        "revenue_concentration": 76,
+        "proprietary_data": 52,
+        "switching_costs": 46,
+        "regulatory_moat": 70
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 25,
+      "name": "AngelList Stack",
+      "ticker": "Private",
+      "category": "Equity Mgmt",
+      "market_cap_b": 0.18,
+      "arr_m": 8.0,
+      "total_risk_score": 63.7,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 76,
+        "proprietary_data": 56,
+        "switching_costs": 46,
+        "regulatory_moat": 66
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 26,
+      "name": "Azlo",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 0.0,
+      "arr_m": 0.0,
+      "total_risk_score": 63.7,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 76,
+        "proprietary_data": 56,
+        "switching_costs": 50,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 27,
+      "name": "Boldin",
+      "ticker": "Private",
+      "category": "Financial Planning",
+      "market_cap_b": 0.35,
+      "arr_m": 28.0,
+      "total_risk_score": 63.3,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 74,
+        "revenue_concentration": 80,
+        "proprietary_data": 52,
+        "switching_costs": 42,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 28,
+      "name": "InStream",
+      "ticker": "Private",
+      "category": "Financial Planning",
+      "market_cap_b": 0.32,
+      "arr_m": 25.0,
+      "total_risk_score": 63.3,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 74,
+        "revenue_concentration": 80,
+        "proprietary_data": 52,
+        "switching_costs": 42,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 29,
+      "name": "Hubly",
+      "ticker": "Private",
+      "category": "CRM",
+      "market_cap_b": 0.28,
+      "arr_m": 18.0,
+      "total_risk_score": 63.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 72,
+        "revenue_concentration": 76,
+        "proprietary_data": 54,
+        "switching_costs": 46,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 30,
+      "name": "SmartVault",
+      "ticker": "Private",
+      "category": "Document Management",
+      "market_cap_b": 0.85,
+      "arr_m": 68.0,
+      "total_risk_score": 63.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 72,
+        "revenue_concentration": 76,
+        "proprietary_data": 54,
+        "switching_costs": 46,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 31,
+      "name": "PreciseFP",
+      "ticker": "Private",
+      "category": "Client Onboarding",
+      "market_cap_b": 0.45,
+      "arr_m": 35.0,
+      "total_risk_score": 63.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 72,
+        "revenue_concentration": 76,
+        "proprietary_data": 54,
+        "switching_costs": 46,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 32,
+      "name": "Pulse360",
+      "ticker": "Private",
+      "category": "Client Engagement",
+      "market_cap_b": 0.32,
+      "arr_m": 24.0,
+      "total_risk_score": 63.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 72,
+        "revenue_concentration": 76,
+        "proprietary_data": 54,
+        "switching_costs": 46,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 33,
+      "name": "Twenty Over Ten",
+      "ticker": "Private",
+      "category": "Marketing",
+      "market_cap_b": 0.28,
+      "arr_m": 22.0,
+      "total_risk_score": 63.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 72,
+        "revenue_concentration": 76,
+        "proprietary_data": 54,
+        "switching_costs": 46,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 34,
+      "name": "SigFig",
+      "ticker": "Private",
+      "category": "Robo-Advisor",
+      "market_cap_b": 0.85,
+      "arr_m": 68.0,
+      "total_risk_score": 63.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 72,
+        "revenue_concentration": 76,
+        "proprietary_data": 54,
+        "switching_costs": 46,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 35,
+      "name": "Routable",
+      "ticker": "Private",
+      "category": "Invoice",
+      "market_cap_b": 0.32,
+      "arr_m": 18.0,
+      "total_risk_score": 63.0,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 76,
+        "proprietary_data": 54,
+        "switching_costs": 50,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 36,
+      "name": "Divvy",
+      "ticker": "Private",
+      "category": "Expense Management",
+      "market_cap_b": 6.8,
+      "arr_m": 180.0,
+      "total_risk_score": 62.6,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 72,
+        "revenue_concentration": 68,
+        "proprietary_data": 52,
+        "switching_costs": 48,
+        "regulatory_moat": 72
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 37,
+      "name": "Bill.com",
+      "ticker": "BILL",
+      "category": "Accounting",
+      "market_cap_b": 6.8,
+      "arr_m": 450.0,
+      "total_risk_score": 62.6,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 72,
+        "revenue_concentration": 75,
+        "proprietary_data": 50,
+        "switching_costs": 45,
+        "regulatory_moat": 68
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 38,
+      "name": "TaxJar",
+      "ticker": "Private",
+      "category": "Tax Software",
+      "market_cap_b": 0.95,
+      "arr_m": 85.0,
+      "total_risk_score": 62.5,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 78,
+        "proprietary_data": 58,
+        "switching_costs": 45,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 39,
+      "name": "RightCapital",
+      "ticker": "Private",
+      "category": "Financial Planning",
+      "market_cap_b": 1.5,
+      "arr_m": 120.0,
+      "total_risk_score": 62.5,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 75,
+        "revenue_concentration": 80,
+        "proprietary_data": 50,
+        "switching_costs": 38,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 40,
+      "name": "Public.com",
+      "ticker": "Private",
+      "category": "Wealth Tech",
+      "market_cap_b": 1.2,
+      "arr_m": 38.0,
+      "total_risk_score": 61.8,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 74,
+        "proprietary_data": 52,
+        "switching_costs": 60,
+        "regulatory_moat": 46
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 41,
+      "name": "Pulley",
+      "ticker": "Private",
+      "category": "Equity Mgmt",
+      "market_cap_b": 0.22,
+      "arr_m": 12.0,
+      "total_risk_score": 61.7,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 74,
+        "proprietary_data": 54,
+        "switching_costs": 44,
+        "regulatory_moat": 64
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 42,
+      "name": "Grasshopper",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 0.18,
+      "arr_m": 8.0,
+      "total_risk_score": 61.7,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 74,
+        "proprietary_data": 54,
+        "switching_costs": 48,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 43,
+      "name": "M1 Finance",
+      "ticker": "Private",
+      "category": "Wealth Tech",
+      "market_cap_b": 1.45,
+      "arr_m": 48.0,
+      "total_risk_score": 61.5,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 74,
+        "proprietary_data": 52,
+        "switching_costs": 58,
+        "regulatory_moat": 46
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 44,
+      "name": "Smartoffice",
+      "ticker": "Private",
+      "category": "CRM",
+      "market_cap_b": 0.42,
+      "arr_m": 35.0,
+      "total_risk_score": 61.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 74,
+        "proprietary_data": 52,
+        "switching_costs": 44,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 45,
+      "name": "ShareFile",
+      "ticker": "CTXS",
+      "category": "Document Management",
+      "market_cap_b": 2.8,
+      "arr_m": 245.0,
+      "total_risk_score": 61.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 74,
+        "proprietary_data": 52,
+        "switching_costs": 44,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 46,
+      "name": "Kwanti",
+      "ticker": "Private",
+      "category": "Portfolio Analytics",
+      "market_cap_b": 0.35,
+      "arr_m": 28.0,
+      "total_risk_score": 61.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 74,
+        "proprietary_data": 52,
+        "switching_costs": 44,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 47,
+      "name": "HiddenLevers",
+      "ticker": "Private",
+      "category": "Risk Analysis",
+      "market_cap_b": 0.65,
+      "arr_m": 48.0,
+      "total_risk_score": 61.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 74,
+        "proprietary_data": 52,
+        "switching_costs": 44,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 48,
+      "name": "Docupace",
+      "ticker": "Private",
+      "category": "Document Management",
+      "market_cap_b": 0.65,
+      "arr_m": 52.0,
+      "total_risk_score": 61.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 74,
+        "proprietary_data": 52,
+        "switching_costs": 44,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 49,
+      "name": "Snappy Kraken",
+      "ticker": "Private",
+      "category": "Marketing",
+      "market_cap_b": 0.45,
+      "arr_m": 35.0,
+      "total_risk_score": 61.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 74,
+        "proprietary_data": 52,
+        "switching_costs": 44,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 50,
+      "name": "AdvisorStream",
+      "ticker": "Private",
+      "category": "Marketing",
+      "market_cap_b": 0.38,
+      "arr_m": 28.0,
+      "total_risk_score": 61.2,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 74,
+        "proprietary_data": 52,
+        "switching_costs": 44,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 51,
+      "name": "Stampli",
+      "ticker": "Private",
+      "category": "Invoice",
+      "market_cap_b": 0.62,
+      "arr_m": 38.0,
+      "total_risk_score": 61.0,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 74,
+        "proprietary_data": 52,
+        "switching_costs": 48,
+        "regulatory_moat": 56
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 52,
+      "name": "FreshBooks",
+      "ticker": "Private",
+      "category": "Accounting",
+      "market_cap_b": 0.85,
+      "arr_m": 95.0,
+      "total_risk_score": 60.3,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 72,
+        "proprietary_data": 48,
+        "switching_costs": 42,
+        "regulatory_moat": 66
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 53,
+      "name": "Pleo",
+      "ticker": "Private",
+      "category": "Expense Management",
+      "market_cap_b": 4.7,
+      "arr_m": 125.0,
+      "total_risk_score": 60.0,
+      "risk_level": "HIGH",
+      "disruption_horizon": "12-24 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 65,
+        "proprietary_data": 50,
+        "switching_costs": 45,
+        "regulatory_moat": 68
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 54,
+      "name": "Webull",
+      "ticker": "Private",
+      "category": "Wealth Tech",
+      "market_cap_b": 1.4,
+      "arr_m": 95.0,
+      "total_risk_score": 59.8,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 66,
+        "revenue_concentration": 72,
+        "proprietary_data": 50,
+        "switching_costs": 58,
+        "regulatory_moat": 44
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 55,
+      "name": "Ledgy",
+      "ticker": "Private",
+      "category": "Equity Mgmt",
+      "market_cap_b": 0.32,
+      "arr_m": 18.0,
+      "total_risk_score": 59.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 66,
+        "revenue_concentration": 72,
+        "proprietary_data": 52,
+        "switching_costs": 42,
+        "regulatory_moat": 62
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 56,
+      "name": "Lili",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 0.28,
+      "arr_m": 15.0,
+      "total_risk_score": 59.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 66,
+        "revenue_concentration": 72,
+        "proprietary_data": 52,
+        "switching_costs": 46,
+        "regulatory_moat": 56
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 57,
+      "name": "Brex",
+      "ticker": "Private",
+      "category": "Expense Management",
+      "market_cap_b": 12.3,
+      "arr_m": 400.0,
+      "total_risk_score": 59.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 60,
+        "proprietary_data": 50,
+        "switching_costs": 45,
+        "regulatory_moat": 70
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 58,
+      "name": "Avalara",
+      "ticker": "AVLR",
+      "category": "Tax Software",
+      "market_cap_b": 8.2,
+      "arr_m": 680.0,
+      "total_risk_score": 59.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 65,
+        "revenue_concentration": 75,
+        "proprietary_data": 55,
+        "switching_costs": 40,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 59,
+      "name": "Riskalyze",
+      "ticker": "Private",
+      "category": "Risk Analysis",
+      "market_cap_b": 0.95,
+      "arr_m": 72.0,
+      "total_risk_score": 59.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 72,
+        "proprietary_data": 50,
+        "switching_costs": 42,
+        "regulatory_moat": 56
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 60,
+      "name": "FMG Suite",
+      "ticker": "Private",
+      "category": "Marketing",
+      "market_cap_b": 0.65,
+      "arr_m": 52.0,
+      "total_risk_score": 59.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 72,
+        "proprietary_data": 50,
+        "switching_costs": 42,
+        "regulatory_moat": 56
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 61,
+      "name": "Junxure",
+      "ticker": "Private",
+      "category": "CRM",
+      "market_cap_b": 0.65,
+      "arr_m": 52.0,
+      "total_risk_score": 59.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 72,
+        "proprietary_data": 50,
+        "switching_costs": 42,
+        "regulatory_moat": 55
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 62,
+      "name": "AdvicePay",
+      "ticker": "Private",
+      "category": "Billing",
+      "market_cap_b": 0.42,
+      "arr_m": 32.0,
+      "total_risk_score": 59.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 72,
+        "proprietary_data": 50,
+        "switching_costs": 42,
+        "regulatory_moat": 55
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 63,
+      "name": "MineralTree",
+      "ticker": "Private",
+      "category": "Invoice",
+      "market_cap_b": 0.45,
+      "arr_m": 42.0,
+      "total_risk_score": 59.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 66,
+        "revenue_concentration": 72,
+        "proprietary_data": 50,
+        "switching_costs": 46,
+        "regulatory_moat": 54
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 64,
+      "name": "Invoiced",
+      "ticker": "Private",
+      "category": "Invoice",
+      "market_cap_b": 0.22,
+      "arr_m": 15.0,
+      "total_risk_score": 59.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 66,
+        "revenue_concentration": 72,
+        "proprietary_data": 50,
+        "switching_costs": 46,
+        "regulatory_moat": 54
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 65,
+      "name": "OnDeck",
+      "ticker": "Private",
+      "category": "Lending",
+      "market_cap_b": 0.18,
+      "arr_m": 38.0,
+      "total_risk_score": 58.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 80,
+        "proprietary_data": 46,
+        "switching_costs": 60,
+        "regulatory_moat": 44
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 66,
+      "name": "Xero",
+      "ticker": "XRO",
+      "category": "Accounting",
+      "market_cap_b": 15.0,
+      "arr_m": 850.0,
+      "total_risk_score": 58.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 70,
+        "proprietary_data": 45,
+        "switching_costs": 40,
+        "regulatory_moat": 65
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 67,
+      "name": "MoneyTree",
+      "ticker": "Private",
+      "category": "Financial Planning",
+      "market_cap_b": 1.2,
+      "arr_m": 95.0,
+      "total_risk_score": 58.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 75,
+        "proprietary_data": 45,
+        "switching_costs": 35,
+        "regulatory_moat": 55
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 68,
+      "name": "MoneyGuidePro",
+      "ticker": "Private",
+      "category": "Financial Planning",
+      "market_cap_b": 2.8,
+      "arr_m": 280.0,
+      "total_risk_score": 57.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 78,
+        "proprietary_data": 45,
+        "switching_costs": 32,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 69,
+      "name": "Gusto Embedded",
+      "ticker": "Private",
+      "category": "Payroll",
+      "market_cap_b": 10.0,
+      "arr_m": 85.0,
+      "total_risk_score": 57.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 66,
+        "revenue_concentration": 70,
+        "proprietary_data": 52,
+        "switching_costs": 42,
+        "regulatory_moat": 46
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 70,
+      "name": "Capdesk",
+      "ticker": "Private",
+      "category": "Equity Mgmt",
+      "market_cap_b": 0.45,
+      "arr_m": 28.0,
+      "total_risk_score": 57.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 64,
+        "revenue_concentration": 70,
+        "proprietary_data": 50,
+        "switching_costs": 40,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 71,
+      "name": "Found",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 0.32,
+      "arr_m": 18.0,
+      "total_risk_score": 57.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 64,
+        "revenue_concentration": 70,
+        "proprietary_data": 50,
+        "switching_costs": 44,
+        "regulatory_moat": 54
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 72,
+      "name": "Personal Capital",
+      "ticker": "Private",
+      "category": "Wealth Tech",
+      "market_cap_b": 3.0,
+      "arr_m": 220.0,
+      "total_risk_score": 57.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 64,
+        "revenue_concentration": 70,
+        "proprietary_data": 48,
+        "switching_costs": 54,
+        "regulatory_moat": 42
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 73,
+      "name": "TurboTax",
+      "ticker": "INTU",
+      "category": "Tax Software",
+      "market_cap_b": 175.0,
+      "arr_m": 3200.0,
+      "total_risk_score": 57.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 60,
+        "proprietary_data": 50,
+        "switching_costs": 50,
+        "regulatory_moat": 45
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 74,
+      "name": "Practifi",
+      "ticker": "Private",
+      "category": "CRM",
+      "market_cap_b": 0.85,
+      "arr_m": 65.0,
+      "total_risk_score": 57.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 66,
+        "revenue_concentration": 70,
+        "proprietary_data": 48,
+        "switching_costs": 40,
+        "regulatory_moat": 54
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 75,
+      "name": "Nitrogen",
+      "ticker": "Private",
+      "category": "Risk Analysis",
+      "market_cap_b": 1.2,
+      "arr_m": 85.0,
+      "total_risk_score": 57.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 66,
+        "revenue_concentration": 70,
+        "proprietary_data": 48,
+        "switching_costs": 40,
+        "regulatory_moat": 54
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 76,
+      "name": "Tipalti",
+      "ticker": "Private",
+      "category": "Invoice",
+      "market_cap_b": 8.5,
+      "arr_m": 280.0,
+      "total_risk_score": 57.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 64,
+        "revenue_concentration": 70,
+        "proprietary_data": 48,
+        "switching_costs": 44,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 77,
+      "name": "PaySimple",
+      "ticker": "Private",
+      "category": "Invoice",
+      "market_cap_b": 0.28,
+      "arr_m": 28.0,
+      "total_risk_score": 57.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 64,
+        "revenue_concentration": 70,
+        "proprietary_data": 48,
+        "switching_costs": 44,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 78,
+      "name": "Prosper",
+      "ticker": "Private",
+      "category": "Lending",
+      "market_cap_b": 0.28,
+      "arr_m": 42.0,
+      "total_risk_score": 56.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 78,
+        "proprietary_data": 44,
+        "switching_costs": 58,
+        "regulatory_moat": 42
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 79,
+      "name": "Wealthbox",
+      "ticker": "Private",
+      "category": "CRM",
+      "market_cap_b": 0.85,
+      "arr_m": 68.0,
+      "total_risk_score": 56.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 65,
+        "revenue_concentration": 70,
+        "proprietary_data": 48,
+        "switching_costs": 40,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 80,
+      "name": "Zoho Books",
+      "ticker": "Private",
+      "category": "Accounting",
+      "market_cap_b": 2.4,
+      "arr_m": 180.0,
+      "total_risk_score": 56.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 66,
+        "revenue_concentration": 68,
+        "proprietary_data": 44,
+        "switching_costs": 38,
+        "regulatory_moat": 62
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 81,
+      "name": "Metromile",
+      "ticker": "Private",
+      "category": "Insurance",
+      "market_cap_b": 0.24,
+      "arr_m": 42.0,
+      "total_risk_score": 56.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 78,
+        "proprietary_data": 45,
+        "switching_costs": 58,
+        "regulatory_moat": 32
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 82,
+      "name": "Sure",
+      "ticker": "Private",
+      "category": "Insurance",
+      "market_cap_b": 0.55,
+      "arr_m": 38.0,
+      "total_risk_score": 56.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 78,
+        "proprietary_data": 44,
+        "switching_costs": 58,
+        "regulatory_moat": 34
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 83,
+      "name": "OnPay",
+      "ticker": "Private",
+      "category": "Payroll",
+      "market_cap_b": 0.45,
+      "arr_m": 38.0,
+      "total_risk_score": 55.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 64,
+        "revenue_concentration": 68,
+        "proprietary_data": 50,
+        "switching_costs": 40,
+        "regulatory_moat": 44
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 84,
+      "name": "Upserve",
+      "ticker": "Private",
+      "category": "POS",
+      "market_cap_b": 0.48,
+      "arr_m": 52.0,
+      "total_risk_score": 55.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 72,
+        "proprietary_data": 46,
+        "switching_costs": 52,
+        "regulatory_moat": 46
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 85,
+      "name": "Relay",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 0.45,
+      "arr_m": 22.0,
+      "total_risk_score": 55.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 68,
+        "proprietary_data": 48,
+        "switching_costs": 42,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 86,
+      "name": "Airbase",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 0.95,
+      "arr_m": 48.0,
+      "total_risk_score": 55.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 68,
+        "proprietary_data": 48,
+        "switching_costs": 42,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 87,
+      "name": "Rho",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 1.2,
+      "arr_m": 38.0,
+      "total_risk_score": 55.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 68,
+        "proprietary_data": 48,
+        "switching_costs": 42,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 88,
+      "name": "Messari",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 0.32,
+      "arr_m": 12.0,
+      "total_risk_score": 55.6,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 72,
+        "proprietary_data": 46,
+        "switching_costs": 62,
+        "regulatory_moat": 36
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 89,
+      "name": "NaviPlan",
+      "ticker": "Private",
+      "category": "Financial Planning",
+      "market_cap_b": 2.1,
+      "arr_m": 185.0,
+      "total_risk_score": 55.6,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 76,
+        "proprietary_data": 42,
+        "switching_costs": 30,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 90,
+      "name": "Robinhood",
+      "ticker": "HOOD",
+      "category": "Wealth Tech",
+      "market_cap_b": 18.0,
+      "arr_m": 650.0,
+      "total_risk_score": 55.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 65,
+        "proprietary_data": 50,
+        "switching_costs": 60,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 91,
+      "name": "Vertex",
+      "ticker": "VERX",
+      "category": "Tax Software",
+      "market_cap_b": 3.8,
+      "arr_m": 480.0,
+      "total_risk_score": 55.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 70,
+        "proprietary_data": 52,
+        "switching_costs": 38,
+        "regulatory_moat": 48
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 92,
+      "name": "MoneyGuidePro Elite",
+      "ticker": "Private",
+      "category": "Financial Planning",
+      "market_cap_b": 2.8,
+      "arr_m": 185.0,
+      "total_risk_score": 55.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 70,
+        "revenue_concentration": 75,
+        "proprietary_data": 45,
+        "switching_costs": 35,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "High"
+      ]
+    },
+    {
+      "rank": 93,
+      "name": "AdvisorEngine CRM",
+      "ticker": "Private",
+      "category": "CRM",
+      "market_cap_b": 0.95,
+      "arr_m": 75.0,
+      "total_risk_score": 55.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 64,
+        "revenue_concentration": 68,
+        "proprietary_data": 46,
+        "switching_costs": 38,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 94,
+      "name": "YCharts",
+      "ticker": "Private",
+      "category": "Investment Research",
+      "market_cap_b": 0.85,
+      "arr_m": 68.0,
+      "total_risk_score": 55.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 64,
+        "revenue_concentration": 68,
+        "proprietary_data": 46,
+        "switching_costs": 38,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 95,
+      "name": "FormFree",
+      "ticker": "Private",
+      "category": "Verification",
+      "market_cap_b": 0.85,
+      "arr_m": 68.0,
+      "total_risk_score": 55.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 64,
+        "revenue_concentration": 68,
+        "proprietary_data": 46,
+        "switching_costs": 38,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 96,
+      "name": "AvidXchange",
+      "ticker": "AVDX",
+      "category": "Invoice",
+      "market_cap_b": 3.2,
+      "arr_m": 320.0,
+      "total_risk_score": 55.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 68,
+        "proprietary_data": 46,
+        "switching_costs": 42,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 97,
+      "name": "Versapay",
+      "ticker": "Private",
+      "category": "Invoice",
+      "market_cap_b": 0.48,
+      "arr_m": 38.0,
+      "total_risk_score": 55.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 68,
+        "proprietary_data": 46,
+        "switching_costs": 42,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 98,
+      "name": "Funding Circle",
+      "ticker": "FCH",
+      "category": "Lending",
+      "market_cap_b": 0.42,
+      "arr_m": 95.0,
+      "total_risk_score": 54.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 76,
+        "proprietary_data": 42,
+        "switching_costs": 56,
+        "regulatory_moat": 40
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 99,
+      "name": "Fundbox",
+      "ticker": "Private",
+      "category": "Lending",
+      "market_cap_b": 0.95,
+      "arr_m": 145.0,
+      "total_risk_score": 54.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 76,
+        "proprietary_data": 42,
+        "switching_costs": 56,
+        "regulatory_moat": 40
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 100,
+      "name": "Bright Health",
+      "ticker": "BHG",
+      "category": "Insurance",
+      "market_cap_b": 0.85,
+      "arr_m": 2400.0,
+      "total_risk_score": 54.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 76,
+        "proprietary_data": 42,
+        "switching_costs": 56,
+        "regulatory_moat": 34
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 101,
+      "name": "Ramp",
+      "ticker": "Private",
+      "category": "Expense Management",
+      "market_cap_b": 8.1,
+      "arr_m": 300.0,
+      "total_risk_score": 54.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 65,
+        "revenue_concentration": 55,
+        "proprietary_data": 45,
+        "switching_costs": 40,
+        "regulatory_moat": 65
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 102,
+      "name": "Redtail",
+      "ticker": "Private",
+      "category": "CRM",
+      "market_cap_b": 1.2,
+      "arr_m": 95.0,
+      "total_risk_score": 54.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 68,
+        "proprietary_data": 45,
+        "switching_costs": 38,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 103,
+      "name": "Corvus Insurance",
+      "ticker": "Private",
+      "category": "Insurance",
+      "market_cap_b": 0.82,
+      "arr_m": 48.0,
+      "total_risk_score": 54.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 76,
+        "proprietary_data": 42,
+        "switching_costs": 56,
+        "regulatory_moat": 32
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 104,
+      "name": "Namely",
+      "ticker": "Private",
+      "category": "Payroll",
+      "market_cap_b": 0.82,
+      "arr_m": 68.0,
+      "total_risk_score": 53.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 66,
+        "proprietary_data": 48,
+        "switching_costs": 38,
+        "regulatory_moat": 42
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 105,
+      "name": "Global Shares",
+      "ticker": "Private",
+      "category": "Equity Mgmt",
+      "market_cap_b": 1.2,
+      "arr_m": 95.0,
+      "total_risk_score": 53.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 66,
+        "proprietary_data": 46,
+        "switching_costs": 36,
+        "regulatory_moat": 56
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 106,
+      "name": "Revel",
+      "ticker": "Private",
+      "category": "POS",
+      "market_cap_b": 0.65,
+      "arr_m": 68.0,
+      "total_risk_score": 53.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 70,
+        "proprietary_data": 44,
+        "switching_costs": 50,
+        "regulatory_moat": 44
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 107,
+      "name": "Novo",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 0.82,
+      "arr_m": 42.0,
+      "total_risk_score": 53.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 66,
+        "proprietary_data": 46,
+        "switching_costs": 40,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 108,
+      "name": "Divvy Banking",
+      "ticker": "BILL",
+      "category": "SMB Finance",
+      "market_cap_b": 6.8,
+      "arr_m": 95.0,
+      "total_risk_score": 53.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 66,
+        "proprietary_data": 46,
+        "switching_costs": 40,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 109,
+      "name": "Jeeves",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 2.3,
+      "arr_m": 52.0,
+      "total_risk_score": 53.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 66,
+        "proprietary_data": 46,
+        "switching_costs": 40,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 110,
+      "name": "Melio",
+      "ticker": "Private",
+      "category": "Invoice",
+      "market_cap_b": 4.0,
+      "arr_m": 85.0,
+      "total_risk_score": 53.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 66,
+        "proprietary_data": 46,
+        "switching_costs": 40,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 111,
+      "name": "Fattmerchant",
+      "ticker": "Private",
+      "category": "Invoice",
+      "market_cap_b": 0.42,
+      "arr_m": 32.0,
+      "total_risk_score": 53.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 66,
+        "proprietary_data": 46,
+        "switching_costs": 40,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 112,
+      "name": "Dune Analytics",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 1.0,
+      "arr_m": 22.0,
+      "total_risk_score": 53.6,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 54,
+        "revenue_concentration": 70,
+        "proprietary_data": 44,
+        "switching_costs": 60,
+        "regulatory_moat": 34
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 113,
+      "name": "Gusto",
+      "ticker": "Private",
+      "category": "Payroll",
+      "market_cap_b": 10.0,
+      "arr_m": 450.0,
+      "total_risk_score": 53.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 65,
+        "proprietary_data": 48,
+        "switching_costs": 38,
+        "regulatory_moat": 42
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 114,
+      "name": "LendingClub",
+      "ticker": "LC",
+      "category": "Lending",
+      "market_cap_b": 1.2,
+      "arr_m": 180.0,
+      "total_risk_score": 53.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 55,
+        "revenue_concentration": 75,
+        "proprietary_data": 40,
+        "switching_costs": 55,
+        "regulatory_moat": 35
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 115,
+      "name": "Wolters Kluwer Tax",
+      "ticker": "WKL",
+      "category": "Tax Software",
+      "market_cap_b": 35.0,
+      "arr_m": 1850.0,
+      "total_risk_score": 53.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 68,
+        "proprietary_data": 50,
+        "switching_costs": 34,
+        "regulatory_moat": 46
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 116,
+      "name": "Pontera",
+      "ticker": "Private",
+      "category": "Retirement",
+      "market_cap_b": 1.2,
+      "arr_m": 95.0,
+      "total_risk_score": 53.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 66,
+        "proprietary_data": 44,
+        "switching_costs": 36,
+        "regulatory_moat": 50
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 117,
+      "name": "Carta",
+      "ticker": "Private",
+      "category": "Equity Mgmt",
+      "market_cap_b": 7.4,
+      "arr_m": 350.0,
+      "total_risk_score": 53.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 65,
+        "proprietary_data": 45,
+        "switching_costs": 35,
+        "regulatory_moat": 55
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 118,
+      "name": "BlueVine",
+      "ticker": "Private",
+      "category": "Lending",
+      "market_cap_b": 1.2,
+      "arr_m": 185.0,
+      "total_risk_score": 52.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 54,
+        "revenue_concentration": 74,
+        "proprietary_data": 40,
+        "switching_costs": 54,
+        "regulatory_moat": 38
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 119,
+      "name": "Schwab Intelligent Portfolios",
+      "ticker": "SCHW",
+      "category": "Robo-Advisor",
+      "market_cap_b": 145.0,
+      "arr_m": 1850.0,
+      "total_risk_score": 52.8,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 68,
+        "proprietary_data": 44,
+        "switching_costs": 36,
+        "regulatory_moat": 48
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 120,
+      "name": "H&R Block",
+      "ticker": "HRB",
+      "category": "Tax Software",
+      "market_cap_b": 6.8,
+      "arr_m": 3800.0,
+      "total_risk_score": 52.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 58,
+        "proprietary_data": 48,
+        "switching_costs": 42,
+        "regulatory_moat": 40
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 121,
+      "name": "Sage Intacct",
+      "ticker": "Private",
+      "category": "Accounting",
+      "market_cap_b": 12.0,
+      "arr_m": 680.0,
+      "total_risk_score": 52.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 64,
+        "proprietary_data": 40,
+        "switching_costs": 34,
+        "regulatory_moat": 58
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 122,
+      "name": "Clover Health",
+      "ticker": "CLOV",
+      "category": "Insurance",
+      "market_cap_b": 1.2,
+      "arr_m": 320.0,
+      "total_risk_score": 52.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 54,
+        "revenue_concentration": 74,
+        "proprietary_data": 40,
+        "switching_costs": 54,
+        "regulatory_moat": 32
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 123,
+      "name": "Quovo",
+      "ticker": "Private",
+      "category": "Data Aggregation",
+      "market_cap_b": 0.45,
+      "arr_m": 38.0,
+      "total_risk_score": 52.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 68,
+        "proprietary_data": 46,
+        "switching_costs": 36,
+        "regulatory_moat": 32
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 124,
+      "name": "Pie Insurance",
+      "ticker": "Private",
+      "category": "Insurance",
+      "market_cap_b": 1.2,
+      "arr_m": 68.0,
+      "total_risk_score": 52.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 54,
+        "revenue_concentration": 74,
+        "proprietary_data": 40,
+        "switching_costs": 54,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 125,
+      "name": "Kin Insurance",
+      "ticker": "Private",
+      "category": "Insurance",
+      "market_cap_b": 0.48,
+      "arr_m": 52.0,
+      "total_risk_score": 52.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 54,
+        "revenue_concentration": 74,
+        "proprietary_data": 40,
+        "switching_costs": 54,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 126,
+      "name": "Zenefits",
+      "ticker": "Private",
+      "category": "Payroll",
+      "market_cap_b": 2.1,
+      "arr_m": 180.0,
+      "total_risk_score": 51.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 60,
+        "revenue_concentration": 64,
+        "proprietary_data": 46,
+        "switching_costs": 36,
+        "regulatory_moat": 40
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 127,
+      "name": "Certent",
+      "ticker": "Private",
+      "category": "Equity Mgmt",
+      "market_cap_b": 2.8,
+      "arr_m": 165.0,
+      "total_risk_score": 51.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 64,
+        "proprietary_data": 44,
+        "switching_costs": 34,
+        "regulatory_moat": 54
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 128,
+      "name": "Vend",
+      "ticker": "Private",
+      "category": "POS",
+      "market_cap_b": 0.82,
+      "arr_m": 85.0,
+      "total_risk_score": 51.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 54,
+        "revenue_concentration": 68,
+        "proprietary_data": 42,
+        "switching_costs": 48,
+        "regulatory_moat": 42
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 129,
+      "name": "Mercury",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 3.0,
+      "arr_m": 125.0,
+      "total_risk_score": 51.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 64,
+        "proprietary_data": 44,
+        "switching_costs": 38,
+        "regulatory_moat": 48
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 130,
+      "name": "Kabbage Checking",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 0.0,
+      "arr_m": 38.0,
+      "total_risk_score": 51.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 64,
+        "proprietary_data": 44,
+        "switching_costs": 38,
+        "regulatory_moat": 48
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 131,
+      "name": "Ramp Banking",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 8.1,
+      "arr_m": 125.0,
+      "total_risk_score": 51.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 64,
+        "proprietary_data": 44,
+        "switching_costs": 38,
+        "regulatory_moat": 48
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 132,
+      "name": "Veem",
+      "ticker": "Private",
+      "category": "Invoice",
+      "market_cap_b": 0.85,
+      "arr_m": 52.0,
+      "total_risk_score": 51.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 64,
+        "proprietary_data": 44,
+        "switching_costs": 38,
+        "regulatory_moat": 48
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 133,
+      "name": "Concur",
+      "ticker": "SAP",
+      "category": "Expense Management",
+      "market_cap_b": 220.0,
+      "arr_m": 2100.0,
+      "total_risk_score": 51.6,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 68,
+        "revenue_concentration": 45,
+        "proprietary_data": 48,
+        "switching_costs": 25,
+        "regulatory_moat": 65
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 134,
+      "name": "Nansen",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 0.75,
+      "arr_m": 18.0,
+      "total_risk_score": 51.6,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 68,
+        "proprietary_data": 42,
+        "switching_costs": 58,
+        "regulatory_moat": 32
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 135,
+      "name": "Thomson Reuters Tax",
+      "ticker": "TRI",
+      "category": "Tax Software",
+      "market_cap_b": 62.0,
+      "arr_m": 2800.0,
+      "total_risk_score": 51.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 66,
+        "proprietary_data": 48,
+        "switching_costs": 32,
+        "regulatory_moat": 44
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 136,
+      "name": "Upstart",
+      "ticker": "UPST",
+      "category": "Lending",
+      "market_cap_b": 3.2,
+      "arr_m": 320.0,
+      "total_risk_score": 51.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 72,
+        "proprietary_data": 38,
+        "switching_costs": 52,
+        "regulatory_moat": 38
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 137,
+      "name": "Afterpay",
+      "ticker": "SQ",
+      "category": "Lending",
+      "market_cap_b": 42.0,
+      "arr_m": 950.0,
+      "total_risk_score": 51.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 72,
+        "proprietary_data": 36,
+        "switching_costs": 52,
+        "regulatory_moat": 42
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 138,
+      "name": "Pontera",
+      "ticker": "Private",
+      "category": "Held-Away Assets",
+      "market_cap_b": 1.2,
+      "arr_m": 95.0,
+      "total_risk_score": 51.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 66,
+        "proprietary_data": 44,
+        "switching_costs": 36,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 139,
+      "name": "Vanguard Personal Advisor",
+      "ticker": "Private",
+      "category": "Robo-Advisor",
+      "market_cap_b": 8500.0,
+      "arr_m": 2100.0,
+      "total_risk_score": 50.8,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 66,
+        "proprietary_data": 42,
+        "switching_costs": 34,
+        "regulatory_moat": 46
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 140,
+      "name": "Lemonade",
+      "ticker": "LMND",
+      "category": "Insurance",
+      "market_cap_b": 1.8,
+      "arr_m": 220.0,
+      "total_risk_score": 50.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 55,
+        "revenue_concentration": 70,
+        "proprietary_data": 40,
+        "switching_costs": 50,
+        "regulatory_moat": 25
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 141,
+      "name": "AdvisorEngine",
+      "ticker": "Private",
+      "category": "Portfolio Management",
+      "market_cap_b": 1.2,
+      "arr_m": 95.0,
+      "total_risk_score": 50.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 66,
+        "proprietary_data": 42,
+        "switching_costs": 32,
+        "regulatory_moat": 46
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 142,
+      "name": "Crunchbase",
+      "ticker": "Private",
+      "category": "Startup Data",
+      "market_cap_b": 2.8,
+      "arr_m": 165.0,
+      "total_risk_score": 50.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 66,
+        "proprietary_data": 42,
+        "switching_costs": 32,
+        "regulatory_moat": 46
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 143,
+      "name": "Oscar Health",
+      "ticker": "OSCR",
+      "category": "Insurance",
+      "market_cap_b": 2.4,
+      "arr_m": 680.0,
+      "total_risk_score": 50.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 72,
+        "proprietary_data": 38,
+        "switching_costs": 52,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 144,
+      "name": "Next Insurance",
+      "ticker": "Private",
+      "category": "Insurance",
+      "market_cap_b": 4.0,
+      "arr_m": 145.0,
+      "total_risk_score": 50.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 72,
+        "proprietary_data": 38,
+        "switching_costs": 52,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 145,
+      "name": "At-Bay",
+      "ticker": "Private",
+      "category": "Insurance",
+      "market_cap_b": 1.4,
+      "arr_m": 85.0,
+      "total_risk_score": 50.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 72,
+        "proprietary_data": 38,
+        "switching_costs": 52,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 146,
+      "name": "Justworks",
+      "ticker": "Private",
+      "category": "Payroll",
+      "market_cap_b": 1.8,
+      "arr_m": 145.0,
+      "total_risk_score": 49.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 62,
+        "proprietary_data": 44,
+        "switching_costs": 34,
+        "regulatory_moat": 38
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 147,
+      "name": "Shareworks",
+      "ticker": "MSCI",
+      "category": "Equity Mgmt",
+      "market_cap_b": 68.0,
+      "arr_m": 580.0,
+      "total_risk_score": 49.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 62,
+        "proprietary_data": 42,
+        "switching_costs": 32,
+        "regulatory_moat": 52
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 148,
+      "name": "Clover",
+      "ticker": "Private",
+      "category": "POS",
+      "market_cap_b": 4.5,
+      "arr_m": 520.0,
+      "total_risk_score": 49.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 66,
+        "proprietary_data": 40,
+        "switching_costs": 46,
+        "regulatory_moat": 40
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 149,
+      "name": "BlueVine Checking",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 1.2,
+      "arr_m": 68.0,
+      "total_risk_score": 49.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 62,
+        "proprietary_data": 42,
+        "switching_costs": 36,
+        "regulatory_moat": 46
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 150,
+      "name": "BlueSnap",
+      "ticker": "Private",
+      "category": "Invoice",
+      "market_cap_b": 0.95,
+      "arr_m": 68.0,
+      "total_risk_score": 49.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 62,
+        "proprietary_data": 42,
+        "switching_costs": 36,
+        "regulatory_moat": 46
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 151,
+      "name": "TRM Labs",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 0.48,
+      "arr_m": 28.0,
+      "total_risk_score": 49.6,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 66,
+        "proprietary_data": 40,
+        "switching_costs": 56,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 152,
+      "name": "Affirm",
+      "ticker": "AFRM",
+      "category": "Lending",
+      "market_cap_b": 8.5,
+      "arr_m": 900.0,
+      "total_risk_score": 49.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 70,
+        "proprietary_data": 35,
+        "switching_costs": 50,
+        "regulatory_moat": 40
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 153,
+      "name": "Root Insurance",
+      "ticker": "ROOT",
+      "category": "Insurance",
+      "market_cap_b": 0.9,
+      "arr_m": 180.0,
+      "total_risk_score": 49.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 75,
+        "proprietary_data": 35,
+        "switching_costs": 55,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 154,
+      "name": "QuickBooks",
+      "ticker": "INTU",
+      "category": "Accounting",
+      "market_cap_b": 175.0,
+      "arr_m": 4200.0,
+      "total_risk_score": 49.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 65,
+        "revenue_concentration": 45,
+        "proprietary_data": 40,
+        "switching_costs": 30,
+        "regulatory_moat": 60
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 155,
+      "name": "ByAllAccounts",
+      "ticker": "Private",
+      "category": "Data Aggregation",
+      "market_cap_b": 0.65,
+      "arr_m": 52.0,
+      "total_risk_score": 48.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 66,
+        "proprietary_data": 42,
+        "switching_costs": 32,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 156,
+      "name": "Capitect",
+      "ticker": "Private",
+      "category": "Portfolio Management",
+      "market_cap_b": 0.65,
+      "arr_m": 48.0,
+      "total_risk_score": 48.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 64,
+        "proprietary_data": 40,
+        "switching_costs": 30,
+        "regulatory_moat": 44
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 157,
+      "name": "CB Insights",
+      "ticker": "Private",
+      "category": "Market Intelligence",
+      "market_cap_b": 1.5,
+      "arr_m": 125.0,
+      "total_risk_score": 48.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 64,
+        "proprietary_data": 40,
+        "switching_costs": 30,
+        "regulatory_moat": 44
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 158,
+      "name": "Hippo",
+      "ticker": "Private",
+      "category": "Insurance",
+      "market_cap_b": 1.5,
+      "arr_m": 95.0,
+      "total_risk_score": 48.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 70,
+        "proprietary_data": 36,
+        "switching_costs": 50,
+        "regulatory_moat": 26
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 159,
+      "name": "Coalition",
+      "ticker": "Private",
+      "category": "Insurance",
+      "market_cap_b": 5.0,
+      "arr_m": 125.0,
+      "total_risk_score": 48.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 70,
+        "proprietary_data": 36,
+        "switching_costs": 50,
+        "regulatory_moat": 26
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 160,
+      "name": "NetSuite",
+      "ticker": "ORCL",
+      "category": "Accounting",
+      "market_cap_b": 285.0,
+      "arr_m": 3200.0,
+      "total_risk_score": 48.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 60,
+        "proprietary_data": 36,
+        "switching_costs": 28,
+        "regulatory_moat": 54
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 161,
+      "name": "Rippling",
+      "ticker": "Private",
+      "category": "Payroll",
+      "market_cap_b": 13.5,
+      "arr_m": 500.0,
+      "total_risk_score": 47.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 58,
+        "revenue_concentration": 55,
+        "proprietary_data": 42,
+        "switching_costs": 32,
+        "regulatory_moat": 40
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 162,
+      "name": "Lightspeed",
+      "ticker": "LSPD",
+      "category": "POS",
+      "market_cap_b": 3.8,
+      "arr_m": 680.0,
+      "total_risk_score": 47.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 64,
+        "proprietary_data": 38,
+        "switching_costs": 44,
+        "regulatory_moat": 38
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 163,
+      "name": "TouchBistro",
+      "ticker": "Private",
+      "category": "POS",
+      "market_cap_b": 1.2,
+      "arr_m": 95.0,
+      "total_risk_score": 47.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 64,
+        "proprietary_data": 38,
+        "switching_costs": 44,
+        "regulatory_moat": 38
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 164,
+      "name": "Brex Banking",
+      "ticker": "Private",
+      "category": "SMB Finance",
+      "market_cap_b": 12.3,
+      "arr_m": 280.0,
+      "total_risk_score": 47.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 54,
+        "revenue_concentration": 60,
+        "proprietary_data": 40,
+        "switching_costs": 34,
+        "regulatory_moat": 44
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 165,
+      "name": "Elliptic",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 0.62,
+      "arr_m": 42.0,
+      "total_risk_score": 47.6,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 64,
+        "proprietary_data": 38,
+        "switching_costs": 54,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 166,
+      "name": "Blockchain.com",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 5.2,
+      "arr_m": 145.0,
+      "total_risk_score": 47.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 63,
+        "proprietary_data": 38,
+        "switching_costs": 53,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 167,
+      "name": "SoFi",
+      "ticker": "SOFI",
+      "category": "Wealth Tech",
+      "market_cap_b": 8.65,
+      "arr_m": 1950.0,
+      "total_risk_score": 47.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 62,
+        "revenue_concentration": 48,
+        "proprietary_data": 46,
+        "switching_costs": 32,
+        "regulatory_moat": 25
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 168,
+      "name": "Klarna",
+      "ticker": "Private",
+      "category": "Lending",
+      "market_cap_b": 6.7,
+      "arr_m": 1200.0,
+      "total_risk_score": 47.0,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 68,
+        "proprietary_data": 32,
+        "switching_costs": 48,
+        "regulatory_moat": 38
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 169,
+      "name": "Folio Institutional",
+      "ticker": "Private",
+      "category": "Brokerage",
+      "market_cap_b": 0.65,
+      "arr_m": 58.0,
+      "total_risk_score": 46.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 64,
+        "proprietary_data": 40,
+        "switching_costs": 30,
+        "regulatory_moat": 26
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 170,
+      "name": "Finicity",
+      "ticker": "Private",
+      "category": "Data Aggregation",
+      "market_cap_b": 1.8,
+      "arr_m": 245.0,
+      "total_risk_score": 46.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 56,
+        "revenue_concentration": 64,
+        "proprietary_data": 40,
+        "switching_costs": 30,
+        "regulatory_moat": 26
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 171,
+      "name": "Increase",
+      "ticker": "Private",
+      "category": "Treasury",
+      "market_cap_b": 0.28,
+      "arr_m": 12.0,
+      "total_risk_score": 46.4,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 64,
+        "proprietary_data": 38,
+        "switching_costs": 42,
+        "regulatory_moat": 34
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 172,
+      "name": "Adhesion Wealth",
+      "ticker": "Private",
+      "category": "TAMP",
+      "market_cap_b": 0.85,
+      "arr_m": 95.0,
+      "total_risk_score": 46.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 54,
+        "revenue_concentration": 64,
+        "proprietary_data": 40,
+        "switching_costs": 30,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 173,
+      "name": "Orion",
+      "ticker": "Private",
+      "category": "Portfolio Management",
+      "market_cap_b": 3.5,
+      "arr_m": 380.0,
+      "total_risk_score": 45.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 62,
+        "proprietary_data": 38,
+        "switching_costs": 28,
+        "regulatory_moat": 42
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 174,
+      "name": "PortfolioCenter",
+      "ticker": "Private",
+      "category": "Portfolio Management",
+      "market_cap_b": 1.8,
+      "arr_m": 165.0,
+      "total_risk_score": 45.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 62,
+        "proprietary_data": 38,
+        "switching_costs": 28,
+        "regulatory_moat": 42
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 175,
+      "name": "Preqin",
+      "ticker": "Private",
+      "category": "Alternative Investment Data",
+      "market_cap_b": 2.1,
+      "arr_m": 285.0,
+      "total_risk_score": 45.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 62,
+        "proprietary_data": 38,
+        "switching_costs": 28,
+        "regulatory_moat": 42
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 176,
+      "name": "Toast",
+      "ticker": "TOST",
+      "category": "POS",
+      "market_cap_b": 11.2,
+      "arr_m": 1850.0,
+      "total_risk_score": 45.6,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 62,
+        "proprietary_data": 36,
+        "switching_costs": 42,
+        "regulatory_moat": 35
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 177,
+      "name": "Binance.US",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 4.2,
+      "arr_m": 580.0,
+      "total_risk_score": 45.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 46,
+        "revenue_concentration": 61,
+        "proprietary_data": 36,
+        "switching_costs": 51,
+        "regulatory_moat": 26
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 178,
+      "name": "Paycom",
+      "ticker": "PAYC",
+      "category": "Payroll",
+      "market_cap_b": 18.5,
+      "arr_m": 1920.0,
+      "total_risk_score": 44.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 54,
+        "revenue_concentration": 58,
+        "proprietary_data": 38,
+        "switching_costs": 28,
+        "regulatory_moat": 34
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 179,
+      "name": "Yodlee",
+      "ticker": "ENTR",
+      "category": "Data Aggregation",
+      "market_cap_b": 4.2,
+      "arr_m": 680.0,
+      "total_risk_score": 44.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 54,
+        "revenue_concentration": 62,
+        "proprietary_data": 38,
+        "switching_costs": 28,
+        "regulatory_moat": 24
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 180,
+      "name": "Finix",
+      "ticker": "Private",
+      "category": "Treasury",
+      "market_cap_b": 0.62,
+      "arr_m": 38.0,
+      "total_risk_score": 44.4,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 46,
+        "revenue_concentration": 62,
+        "proprietary_data": 36,
+        "switching_costs": 40,
+        "regulatory_moat": 32
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 181,
+      "name": "Vestmark",
+      "ticker": "Private",
+      "category": "TAMP",
+      "market_cap_b": 1.2,
+      "arr_m": 165.0,
+      "total_risk_score": 44.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 62,
+        "proprietary_data": 38,
+        "switching_costs": 28,
+        "regulatory_moat": 26
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 182,
+      "name": "Chainalysis",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 8.6,
+      "arr_m": 250.0,
+      "total_risk_score": 44.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 45,
+        "revenue_concentration": 60,
+        "proprietary_data": 35,
+        "switching_costs": 50,
+        "regulatory_moat": 25
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 183,
+      "name": "E*TRADE",
+      "ticker": "MS",
+      "category": "Wealth Tech",
+      "market_cap_b": 185.0,
+      "arr_m": 2800.0,
+      "total_risk_score": 44.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 58,
+        "proprietary_data": 36,
+        "switching_costs": 42,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 184,
+      "name": "BlackDiamond",
+      "ticker": "Private",
+      "category": "Portfolio Management",
+      "market_cap_b": 2.8,
+      "arr_m": 320.0,
+      "total_risk_score": 43.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 60,
+        "proprietary_data": 36,
+        "switching_costs": 26,
+        "regulatory_moat": 40
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 185,
+      "name": "Addepar",
+      "ticker": "Private",
+      "category": "Portfolio Management",
+      "market_cap_b": 5.0,
+      "arr_m": 280.0,
+      "total_risk_score": 43.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 60,
+        "proprietary_data": 36,
+        "switching_costs": 26,
+        "regulatory_moat": 40
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 186,
+      "name": "PitchBook",
+      "ticker": "Private",
+      "category": "Private Market Data",
+      "market_cap_b": 3.2,
+      "arr_m": 450.0,
+      "total_risk_score": 43.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 60,
+        "proprietary_data": 36,
+        "switching_costs": 26,
+        "regulatory_moat": 40
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 187,
+      "name": "DriveWealth",
+      "ticker": "Private",
+      "category": "Brokerage Infrastructure",
+      "market_cap_b": 0.95,
+      "arr_m": 85.0,
+      "total_risk_score": 43.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 62,
+        "proprietary_data": 38,
+        "switching_costs": 28,
+        "regulatory_moat": 22
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 188,
+      "name": "Shopify POS",
+      "ticker": "SHOP",
+      "category": "POS",
+      "market_cap_b": 85.0,
+      "arr_m": 7200.0,
+      "total_risk_score": 43.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 46,
+        "revenue_concentration": 60,
+        "proprietary_data": 34,
+        "switching_costs": 40,
+        "regulatory_moat": 32
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 189,
+      "name": "Gemini",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 7.1,
+      "arr_m": 420.0,
+      "total_risk_score": 43.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 44,
+        "revenue_concentration": 59,
+        "proprietary_data": 34,
+        "switching_costs": 49,
+        "regulatory_moat": 24
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 190,
+      "name": "Paylocity",
+      "ticker": "PCTY",
+      "category": "Payroll",
+      "market_cap_b": 16.8,
+      "arr_m": 1850.0,
+      "total_risk_score": 42.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 56,
+        "proprietary_data": 36,
+        "switching_costs": 26,
+        "regulatory_moat": 32
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 191,
+      "name": "MX",
+      "ticker": "Private",
+      "category": "Data Aggregation",
+      "market_cap_b": 2.8,
+      "arr_m": 320.0,
+      "total_risk_score": 42.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 52,
+        "revenue_concentration": 60,
+        "proprietary_data": 36,
+        "switching_costs": 26,
+        "regulatory_moat": 22
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 192,
+      "name": "Treasury Prime",
+      "ticker": "Private",
+      "category": "Treasury",
+      "market_cap_b": 0.32,
+      "arr_m": 18.0,
+      "total_risk_score": 42.4,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 44,
+        "revenue_concentration": 60,
+        "proprietary_data": 34,
+        "switching_costs": 38,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 193,
+      "name": "AssetMark",
+      "ticker": "Private",
+      "category": "TAMP",
+      "market_cap_b": 3.5,
+      "arr_m": 520.0,
+      "total_risk_score": 42.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 60,
+        "proprietary_data": 36,
+        "switching_costs": 26,
+        "regulatory_moat": 24
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 194,
+      "name": "TD Ameritrade",
+      "ticker": "SCHW",
+      "category": "Wealth Tech",
+      "market_cap_b": 145.0,
+      "arr_m": 4200.0,
+      "total_risk_score": 42.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 46,
+        "revenue_concentration": 56,
+        "proprietary_data": 34,
+        "switching_costs": 40,
+        "regulatory_moat": 26
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 195,
+      "name": "Tamarac",
+      "ticker": "ENTR",
+      "category": "Portfolio Management",
+      "market_cap_b": 4.2,
+      "arr_m": 420.0,
+      "total_risk_score": 41.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 58,
+        "proprietary_data": 34,
+        "switching_costs": 24,
+        "regulatory_moat": 38
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 196,
+      "name": "Box",
+      "ticker": "BOX",
+      "category": "Document Management",
+      "market_cap_b": 4.2,
+      "arr_m": 980.0,
+      "total_risk_score": 41.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 58,
+        "proprietary_data": 34,
+        "switching_costs": 24,
+        "regulatory_moat": 38
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 197,
+      "name": "Morningstar Direct",
+      "ticker": "MORN",
+      "category": "Investment Research",
+      "market_cap_b": 12.5,
+      "arr_m": 1200.0,
+      "total_risk_score": 41.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 58,
+        "proprietary_data": 34,
+        "switching_costs": 24,
+        "regulatory_moat": 38
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 198,
+      "name": "Altruist Clearing",
+      "ticker": "Private",
+      "category": "Clearing",
+      "market_cap_b": 1.8,
+      "arr_m": 68.0,
+      "total_risk_score": 41.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 60,
+        "proprietary_data": 36,
+        "switching_costs": 26,
+        "regulatory_moat": 20
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 199,
+      "name": "Aloha",
+      "ticker": "NCR",
+      "category": "POS",
+      "market_cap_b": 8.2,
+      "arr_m": 1200.0,
+      "total_risk_score": 41.5,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 44,
+        "revenue_concentration": 58,
+        "proprietary_data": 32,
+        "switching_costs": 38,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 200,
+      "name": "Kraken",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 10.5,
+      "arr_m": 680.0,
+      "total_risk_score": 41.2,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 42,
+        "revenue_concentration": 57,
+        "proprietary_data": 32,
+        "switching_costs": 47,
+        "regulatory_moat": 22
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 201,
+      "name": "Paychex",
+      "ticker": "PAYX",
+      "category": "Payroll",
+      "market_cap_b": 45.0,
+      "arr_m": 5200.0,
+      "total_risk_score": 40.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 54,
+        "proprietary_data": 34,
+        "switching_costs": 24,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 202,
+      "name": "TriNet",
+      "ticker": "TNET",
+      "category": "Payroll",
+      "market_cap_b": 3.2,
+      "arr_m": 1250.0,
+      "total_risk_score": 40.9,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 54,
+        "proprietary_data": 34,
+        "switching_costs": 24,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 203,
+      "name": "Envestnet Yodlee",
+      "ticker": "ENV",
+      "category": "Data Aggregation",
+      "market_cap_b": 2.8,
+      "arr_m": 580.0,
+      "total_risk_score": 40.7,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 50,
+        "revenue_concentration": 58,
+        "proprietary_data": 34,
+        "switching_costs": 24,
+        "regulatory_moat": 20
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 204,
+      "name": "Sila",
+      "ticker": "Private",
+      "category": "Treasury",
+      "market_cap_b": 0.45,
+      "arr_m": 22.0,
+      "total_risk_score": 40.4,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 42,
+        "revenue_concentration": 58,
+        "proprietary_data": 32,
+        "switching_costs": 36,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 205,
+      "name": "Synctera",
+      "ticker": "Private",
+      "category": "Treasury",
+      "market_cap_b": 0.48,
+      "arr_m": 18.0,
+      "total_risk_score": 40.4,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 42,
+        "revenue_concentration": 58,
+        "proprietary_data": 32,
+        "switching_costs": 36,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 206,
+      "name": "Envestnet",
+      "ticker": "ENV",
+      "category": "TAMP",
+      "market_cap_b": 2.8,
+      "arr_m": 1200.0,
+      "total_risk_score": 40.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 58,
+        "proprietary_data": 34,
+        "switching_costs": 24,
+        "regulatory_moat": 22
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 207,
+      "name": "Morningstar Advisor Workstation",
+      "ticker": "MORN",
+      "category": "Platform",
+      "market_cap_b": 12.5,
+      "arr_m": 950.0,
+      "total_risk_score": 40.3,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 58,
+        "proprietary_data": 34,
+        "switching_costs": 24,
+        "regulatory_moat": 22
+      },
+      "competitive_threats": [
+        "Elevated"
+      ]
+    },
+    {
+      "rank": 208,
+      "name": "Interactive Brokers",
+      "ticker": "IBKR",
+      "category": "Wealth Tech",
+      "market_cap_b": 28.0,
+      "arr_m": 1850.0,
+      "total_risk_score": 40.1,
+      "risk_level": "ELEVATED",
+      "disruption_horizon": "24-36 months",
+      "metrics": {
+        "ai_replicability": 44,
+        "revenue_concentration": 54,
+        "proprietary_data": 32,
+        "switching_costs": 38,
+        "regulatory_moat": 24
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 209,
+      "name": "Morningstar Office",
+      "ticker": "MORN",
+      "category": "Portfolio Management",
+      "market_cap_b": 12.5,
+      "arr_m": 850.0,
+      "total_risk_score": 39.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 46,
+        "revenue_concentration": 56,
+        "proprietary_data": 32,
+        "switching_costs": 22,
+        "regulatory_moat": 36
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 210,
+      "name": "Dropbox Business",
+      "ticker": "DBX",
+      "category": "Document Management",
+      "market_cap_b": 8.5,
+      "arr_m": 2400.0,
+      "total_risk_score": 39.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 46,
+        "revenue_concentration": 56,
+        "proprietary_data": 32,
+        "switching_costs": 22,
+        "regulatory_moat": 36
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 211,
+      "name": "Altruist",
+      "ticker": "Private",
+      "category": "Custodian",
+      "market_cap_b": 1.8,
+      "arr_m": 125.0,
+      "total_risk_score": 39.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 58,
+        "proprietary_data": 34,
+        "switching_costs": 24,
+        "regulatory_moat": 18
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 212,
+      "name": "Salesforce FSC",
+      "ticker": "CRM",
+      "category": "CRM",
+      "market_cap_b": 285.0,
+      "arr_m": 3200.0,
+      "total_risk_score": 39.8,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 45,
+        "revenue_concentration": 55,
+        "proprietary_data": 32,
+        "switching_costs": 25,
+        "regulatory_moat": 35
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 213,
+      "name": "Micros",
+      "ticker": "ORCL",
+      "category": "POS",
+      "market_cap_b": 285.0,
+      "arr_m": 2800.0,
+      "total_risk_score": 39.5,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 42,
+        "revenue_concentration": 56,
+        "proprietary_data": 30,
+        "switching_costs": 36,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 214,
+      "name": "Coinbase",
+      "ticker": "COIN",
+      "category": "Crypto",
+      "market_cap_b": 52.0,
+      "arr_m": 1800.0,
+      "total_risk_score": 39.2,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 40,
+        "revenue_concentration": 55,
+        "proprietary_data": 30,
+        "switching_costs": 45,
+        "regulatory_moat": 20
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 215,
+      "name": "ADP",
+      "ticker": "ADP",
+      "category": "Payroll",
+      "market_cap_b": 98.0,
+      "arr_m": 16500.0,
+      "total_risk_score": 38.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 52,
+        "proprietary_data": 32,
+        "switching_costs": 22,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 216,
+      "name": "Insperity",
+      "ticker": "NSP",
+      "category": "Payroll",
+      "market_cap_b": 4.8,
+      "arr_m": 1420.0,
+      "total_risk_score": 38.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 48,
+        "revenue_concentration": 52,
+        "proprietary_data": 32,
+        "switching_costs": 22,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 217,
+      "name": "BitGo",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 2.1,
+      "arr_m": 68.0,
+      "total_risk_score": 38.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 40,
+        "revenue_concentration": 54,
+        "proprietary_data": 30,
+        "switching_costs": 44,
+        "regulatory_moat": 20
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 218,
+      "name": "Dwolla",
+      "ticker": "Private",
+      "category": "Treasury",
+      "market_cap_b": 0.85,
+      "arr_m": 52.0,
+      "total_risk_score": 38.4,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 40,
+        "revenue_concentration": 56,
+        "proprietary_data": 30,
+        "switching_costs": 34,
+        "regulatory_moat": 26
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 219,
+      "name": "Column",
+      "ticker": "Private",
+      "category": "Treasury",
+      "market_cap_b": 0.82,
+      "arr_m": 28.0,
+      "total_risk_score": 38.4,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 40,
+        "revenue_concentration": 56,
+        "proprietary_data": 30,
+        "switching_costs": 34,
+        "regulatory_moat": 26
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 220,
+      "name": "Interactive Advisors",
+      "ticker": "IBKR",
+      "category": "Platform",
+      "market_cap_b": 28.0,
+      "arr_m": 850.0,
+      "total_risk_score": 38.1,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 46,
+        "revenue_concentration": 56,
+        "proprietary_data": 32,
+        "switching_costs": 22,
+        "regulatory_moat": 18
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 221,
+      "name": "Synapse",
+      "ticker": "Private",
+      "category": "Banking Infra",
+      "market_cap_b": 0.08,
+      "arr_m": 12.0,
+      "total_risk_score": 37.2,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 40,
+        "revenue_concentration": 55,
+        "proprietary_data": 30,
+        "switching_costs": 28,
+        "regulatory_moat": 25
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 222,
+      "name": "Anchorage",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 3.0,
+      "arr_m": 85.0,
+      "total_risk_score": 36.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 38,
+        "revenue_concentration": 52,
+        "proprietary_data": 28,
+        "switching_costs": 42,
+        "regulatory_moat": 18
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 223,
+      "name": "Paxos",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 2.4,
+      "arr_m": 95.0,
+      "total_risk_score": 36.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 38,
+        "revenue_concentration": 52,
+        "proprietary_data": 28,
+        "switching_costs": 42,
+        "regulatory_moat": 18
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 224,
+      "name": "SEI",
+      "ticker": "SEIC",
+      "category": "TAMP",
+      "market_cap_b": 8.5,
+      "arr_m": 2100.0,
+      "total_risk_score": 36.5,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 44,
+        "revenue_concentration": 54,
+        "proprietary_data": 30,
+        "switching_costs": 20,
+        "regulatory_moat": 20
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 225,
+      "name": "Modern Treasury",
+      "ticker": "Private",
+      "category": "Treasury",
+      "market_cap_b": 2.1,
+      "arr_m": 68.0,
+      "total_risk_score": 36.4,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 38,
+        "revenue_concentration": 54,
+        "proprietary_data": 28,
+        "switching_costs": 32,
+        "regulatory_moat": 24
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 226,
+      "name": "MX",
+      "ticker": "Private",
+      "category": "Banking Infra",
+      "market_cap_b": 2.8,
+      "arr_m": 145.0,
+      "total_risk_score": 36.1,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 38,
+        "revenue_concentration": 54,
+        "proprietary_data": 28,
+        "switching_costs": 26,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 227,
+      "name": "TrueLayer",
+      "ticker": "Private",
+      "category": "Banking Infra",
+      "market_cap_b": 1.0,
+      "arr_m": 58.0,
+      "total_risk_score": 36.1,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 38,
+        "revenue_concentration": 54,
+        "proprietary_data": 28,
+        "switching_costs": 26,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 228,
+      "name": "Shareholders Service Group",
+      "ticker": "Private",
+      "category": "Transfer Agent",
+      "market_cap_b": 0.45,
+      "arr_m": 85.0,
+      "total_risk_score": 36.1,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 44,
+        "revenue_concentration": 54,
+        "proprietary_data": 30,
+        "switching_costs": 20,
+        "regulatory_moat": 16
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 229,
+      "name": "FactSet",
+      "ticker": "FDS",
+      "category": "Investment Research",
+      "market_cap_b": 18.2,
+      "arr_m": 2100.0,
+      "total_risk_score": 35.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 42,
+        "revenue_concentration": 52,
+        "proprietary_data": 28,
+        "switching_costs": 18,
+        "regulatory_moat": 32
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 230,
+      "name": "Fireblocks",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 8.0,
+      "arr_m": 125.0,
+      "total_risk_score": 34.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 36,
+        "revenue_concentration": 50,
+        "proprietary_data": 26,
+        "switching_costs": 40,
+        "regulatory_moat": 16
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 231,
+      "name": "Apex Clearing",
+      "ticker": "Private",
+      "category": "Clearing",
+      "market_cap_b": 4.2,
+      "arr_m": 680.0,
+      "total_risk_score": 34.2,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 42,
+        "revenue_concentration": 52,
+        "proprietary_data": 28,
+        "switching_costs": 18,
+        "regulatory_moat": 15
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 232,
+      "name": "Finicity",
+      "ticker": "Private",
+      "category": "Banking Infra",
+      "market_cap_b": 1.8,
+      "arr_m": 125.0,
+      "total_risk_score": 34.1,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 36,
+        "revenue_concentration": 52,
+        "proprietary_data": 26,
+        "switching_costs": 24,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 233,
+      "name": "Tink",
+      "ticker": "Private",
+      "category": "Banking Infra",
+      "market_cap_b": 2.2,
+      "arr_m": 95.0,
+      "total_risk_score": 34.1,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 36,
+        "revenue_concentration": 52,
+        "proprietary_data": 26,
+        "switching_costs": 24,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 234,
+      "name": "American Stock Transfer",
+      "ticker": "Private",
+      "category": "Transfer Agent",
+      "market_cap_b": 0.85,
+      "arr_m": 165.0,
+      "total_risk_score": 34.1,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 42,
+        "revenue_concentration": 52,
+        "proprietary_data": 28,
+        "switching_costs": 18,
+        "regulatory_moat": 14
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 235,
+      "name": "Capital IQ",
+      "ticker": "SPGI",
+      "category": "Investment Research",
+      "market_cap_b": 85.0,
+      "arr_m": 3800.0,
+      "total_risk_score": 33.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 40,
+        "revenue_concentration": 50,
+        "proprietary_data": 26,
+        "switching_costs": 16,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 236,
+      "name": "Plaid",
+      "ticker": "Private",
+      "category": "Banking Infra",
+      "market_cap_b": 13.4,
+      "arr_m": 400.0,
+      "total_risk_score": 33.5,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 35,
+        "revenue_concentration": 50,
+        "proprietary_data": 25,
+        "switching_costs": 25,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 237,
+      "name": "Circle",
+      "ticker": "Private",
+      "category": "Crypto",
+      "market_cap_b": 9.0,
+      "arr_m": 580.0,
+      "total_risk_score": 32.9,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 34,
+        "revenue_concentration": 48,
+        "proprietary_data": 24,
+        "switching_costs": 38,
+        "regulatory_moat": 14
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 238,
+      "name": "TD Ameritrade Institutional",
+      "ticker": "SCHW",
+      "category": "Custodian",
+      "market_cap_b": 145.0,
+      "arr_m": 3800.0,
+      "total_risk_score": 32.3,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 40,
+        "revenue_concentration": 50,
+        "proprietary_data": 26,
+        "switching_costs": 16,
+        "regulatory_moat": 14
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 239,
+      "name": "Yodlee",
+      "ticker": "ENTR",
+      "category": "Banking Infra",
+      "market_cap_b": 4.2,
+      "arr_m": 320.0,
+      "total_risk_score": 32.1,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 34,
+        "revenue_concentration": 50,
+        "proprietary_data": 24,
+        "switching_costs": 22,
+        "regulatory_moat": 26
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 240,
+      "name": "Computershare",
+      "ticker": "CPU",
+      "category": "Transfer Agent",
+      "market_cap_b": 8.2,
+      "arr_m": 2400.0,
+      "total_risk_score": 32.1,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 40,
+        "revenue_concentration": 50,
+        "proprietary_data": 26,
+        "switching_costs": 16,
+        "regulatory_moat": 12
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 241,
+      "name": "Schwab Advisor Services",
+      "ticker": "SCHW",
+      "category": "Custodian",
+      "market_cap_b": 145.0,
+      "arr_m": 5200.0,
+      "total_risk_score": 30.3,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 38,
+        "revenue_concentration": 48,
+        "proprietary_data": 24,
+        "switching_costs": 14,
+        "regulatory_moat": 12
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 242,
+      "name": "Unit",
+      "ticker": "Private",
+      "category": "Banking Infra",
+      "market_cap_b": 1.2,
+      "arr_m": 85.0,
+      "total_risk_score": 28.6,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 32,
+        "revenue_concentration": 48,
+        "proprietary_data": 22,
+        "switching_costs": 18,
+        "regulatory_moat": 12
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 243,
+      "name": "Checkout.com",
+      "ticker": "Private",
+      "category": "Payments",
+      "market_cap_b": 40.0,
+      "arr_m": 850.0,
+      "total_risk_score": 28.5,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 28,
+        "revenue_concentration": 38,
+        "proprietary_data": 22,
+        "switching_costs": 28,
+        "regulatory_moat": 28
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 244,
+      "name": "Fidelity Institutional",
+      "ticker": "FIS",
+      "category": "Custodian",
+      "market_cap_b": 185.0,
+      "arr_m": 6800.0,
+      "total_risk_score": 28.3,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 36,
+        "revenue_concentration": 46,
+        "proprietary_data": 22,
+        "switching_costs": 12,
+        "regulatory_moat": 10
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 245,
+      "name": "National Financial Services",
+      "ticker": "FIS",
+      "category": "Custodian",
+      "market_cap_b": 185.0,
+      "arr_m": 3200.0,
+      "total_risk_score": 28.3,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 36,
+        "revenue_concentration": 46,
+        "proprietary_data": 22,
+        "switching_costs": 12,
+        "regulatory_moat": 10
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 246,
+      "name": "Marqeta",
+      "ticker": "MQ",
+      "category": "Banking Infra",
+      "market_cap_b": 2.1,
+      "arr_m": 350.0,
+      "total_risk_score": 27.5,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 30,
+        "revenue_concentration": 45,
+        "proprietary_data": 20,
+        "switching_costs": 20,
+        "regulatory_moat": 15
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 247,
+      "name": "Pershing",
+      "ticker": "BK",
+      "category": "Custodian",
+      "market_cap_b": 68.0,
+      "arr_m": 4200.0,
+      "total_risk_score": 26.3,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 34,
+        "revenue_concentration": 44,
+        "proprietary_data": 20,
+        "switching_costs": 10,
+        "regulatory_moat": 8
+      },
+      "competitive_threats": [
+        "Moderate"
+      ]
+    },
+    {
+      "rank": 248,
+      "name": "PayPal",
+      "ticker": "PYPL",
+      "category": "Payments",
+      "market_cap_b": 62.0,
+      "arr_m": 9200.0,
+      "total_risk_score": 26.2,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 25,
+        "revenue_concentration": 35,
+        "proprietary_data": 20,
+        "switching_costs": 25,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Low"
+      ]
+    },
+    {
+      "rank": 249,
+      "name": "Square",
+      "ticker": "SQ",
+      "category": "Payments",
+      "market_cap_b": 42.0,
+      "arr_m": 5200.0,
+      "total_risk_score": 26.2,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 25,
+        "revenue_concentration": 35,
+        "proprietary_data": 20,
+        "switching_costs": 25,
+        "regulatory_moat": 30
+      },
+      "competitive_threats": [
+        "Low"
+      ]
+    },
+    {
+      "rank": 250,
+      "name": "Adyen",
+      "ticker": "ADYEN",
+      "category": "Payments",
+      "market_cap_b": 45.0,
+      "arr_m": 4800.0,
+      "total_risk_score": 22.8,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 22,
+        "revenue_concentration": 32,
+        "proprietary_data": 18,
+        "switching_costs": 22,
+        "regulatory_moat": 20
+      },
+      "competitive_threats": [
+        "Low"
+      ]
+    },
+    {
+      "rank": 251,
+      "name": "Stripe",
+      "ticker": "Private",
+      "category": "Payments",
+      "market_cap_b": 65.0,
+      "arr_m": 7500.0,
+      "total_risk_score": 21.2,
+      "risk_level": "MODERATE",
+      "disruption_horizon": "36+ months",
+      "metrics": {
+        "ai_replicability": 20,
+        "revenue_concentration": 30,
+        "proprietary_data": 15,
+        "switching_costs": 20,
+        "regulatory_moat": 25
+      },
+      "competitive_threats": [
+        "Low"
+      ]
+    }
+  ],
+  "active_ai_threats": [
+    {
+      "name": "Claude Cowork",
+      "impact_count": 23,
+      "launched": "Feb 3, 2026"
+    },
+    {
+      "name": "GPT-4 Turbo",
+      "impact_count": 9,
+      "launched": "Jan 28, 2026"
+    },
+    {
+      "name": "Other AI Tools",
+      "impact_count": 69,
+      "launched": "Various"
+    }
+  ]
+}
